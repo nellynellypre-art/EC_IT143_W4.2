@@ -1,0 +1,2 @@
+-- Step 8: Call stored procedure
+--EXEC dbo.sp_load_riverdale_parkcount;

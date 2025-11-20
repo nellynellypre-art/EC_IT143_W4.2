@@ -1,0 +1,3 @@
+-- Step 2: Begin creating an answer
+-- Sub-answer 1: 1 + 1 = 2
+-- Next step: Write an ad hoc query to calculate it
